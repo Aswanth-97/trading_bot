@@ -53,13 +53,14 @@ python cli.py   --symbol BTCUSDT   --side BUY   --type LIMIT   --quantity 0.002 
 Order Placed Successfully
 ========================================
 Symbol       : BTCUSDT
-Order ID     : 19514026347
-Status       : NEW
+Order ID     : 19522103544
 Side         : BUY
-Type         : MARKET
-Quantity     : 0.001
-Executed Qty : 0.000
-
+Type         : LIMIT
+Status       : NEW
+Quantity     : 0.0020
+Executed Qty : 0.0000
+Price        : 30000.00
+========================================
 
 
 

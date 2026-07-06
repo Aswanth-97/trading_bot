@@ -2,28 +2,9 @@ Binance Futures Testnet Trading Bot
 
 A command-line Python application for placing Market and Limit orders on the Binance Futures Testnet (USDT-M). The project is built with a modular structure, input validation, logging, and exception handling.
 
-Project Structure---->
-trading_bot/
-│
-├── bot/
-│   ├── client.py              # Binance API wrapper
-│   ├── orders.py              # Order placement logic
-│   ├── validators.py          # Input validation
-│   └── logging_config.py      # Logging configuration
-│
-├── logs/
-│   └── trading_bot.log
-│
-├── cli.py                     # CLI entry point
-├── config.py                  # Environment configuration
-├── .env                       # API credentials (not committed)
-├── requirements.txt
-├── .gitignore
-└── README.md
 
 
-
-Installation
+Installation:>>>>
 
 Clone the repository:
 

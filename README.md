@@ -8,8 +8,8 @@ Installation:>>>>
 
 Clone the repository:
 
-git clone <your-repository-url>
-cd trading_bot
+git clone https://github.com/Aswanth-97/Trading_bot.git
+cd Trading_bot
 
 Create a virtual environment:
 
@@ -19,6 +19,7 @@ Activate it:
 
 Linux / macOS
 source .venv/bin/activate
+
 Windows
 .venv\Scripts\activate
 
